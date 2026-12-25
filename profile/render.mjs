@@ -225,6 +225,7 @@ async function buildPortraitGrid(photoFile) {
     ];
     const bgLum = corners.reduce((a, b) => a + b, 0) / corners.length;
 
+    const isDarkBg = bgLum < 60;
     const grid = [];
     for (let y = 0; y < size; y++) {
       const row = [];
@@ -234,11 +235,13 @@ async function buildPortraitGrid(photoFile) {
         const dx = (x - (size - 1) / 2) / (size / 2);
         const dy = (y - (size - 1) / 2) / (size / 2);
         const dist = Math.sqrt(dx * dx + dy * dy);
-        if (dist > 1.06 || Math.abs(lum - bgLum) < 12) {
+        if (dist > 1.08 || Math.abs(lum - bgLum) < 16) {
           row.push(0); // empty background square
         } else {
-          // Map brightness 0..255 into 1..6 (6 active shades + 0 empty = 7 shades total)
-          const level = Math.max(1, Math.min(6, Math.ceil(((255 - lum) / 255) * 6)));
+          // For dark-bg emblems, brighter pixels map to higher accent intensity (1..6)
+          // For light-bg photos, darker pixels map to higher intensity (1..6)
+          const normalized = isDarkBg ? (lum / 255) : ((255 - lum) / 255);
+          const level = Math.max(1, Math.min(6, Math.ceil(normalized * 6)));
           row.push(level);
         }
       }
