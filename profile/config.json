@@ -1,0 +1,109 @@
+{
+  "username": "luka-gogoladze",
+  "displayName": "digital master",
+  "role": "Mobile App Developer, CyberSecurity",
+  "location": "Georgia",
+  "photo": "profile/avatar.png",
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitShades": ["#F1E2DD", "#FBE4E0", "#F7C6BF", "#F09B93", "#E8645C", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitShades": ["#24100F", "#3F0B0E", "#5A0D12", "#8A1218", "#C1151B", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    { "message": "building RITMO — NFC focus & app blocker", "date": "today" },
+    { "message": "learning Mobile Security & System Design", "date": "this week" },
+    { "message": "shipped cross-platform fasting & reader apps", "date": "last month" },
+    { "message": "started coding mobile apps in Georgia", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "React Native", "icon": "react" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Android", "icon": "android" }
+  ],
+  "projects": [
+    {
+      "name": "ritmo",
+      "url": "https://github.com/luka-gogoladze/ritmo",
+      "description": "Digital focus & physical NFC app blocker built for deep work.",
+      "language": "Dart",
+      "languageColor": "#0175C2",
+      "tags": ["Flutter", "NFC", "Android"]
+    },
+    {
+      "name": "my-fasting",
+      "url": "https://github.com/luka-gogoladze/my-fasting",
+      "description": "Spiritual app for managing fasting disciplines with precision timing.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["React Native", "Push API", "TS"]
+    },
+    {
+      "name": "bible",
+      "url": "https://github.com/luka-gogoladze/bible",
+      "description": "High-performance offline reader with custom rendering engine.",
+      "language": "JavaScript",
+      "languageColor": "#F7DF1E",
+      "tags": ["React Native", "Offline", "Reader"]
+    },
+    {
+      "name": "taxi-app",
+      "url": "https://github.com/luka-gogoladze/taxi-app",
+      "description": "Full-stack mobile solution with real-time tracking and auth.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Firebase", "Maps API", "RN"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@TheGogola",
+      "url": "https://instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "luka-gogoladze",
+      "url": "https://github.com/luka-gogoladze",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "luka-gogoladze-dev",
+      "url": "https://www.linkedin.com/in/luka-gogoladze-dev/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "luka.gogoladze.dev",
+      "url": "mailto:luka.gogoladze.dev@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
